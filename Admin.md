@@ -1,4 +1,3 @@
-# Admin
 How to check if user has needed privileges?
 ```
 <?php
